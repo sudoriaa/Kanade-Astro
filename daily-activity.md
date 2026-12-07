@@ -1,5 +1,1 @@
-# Daily activity
-
-- 2026-11-30: daily check-in
-- 2026-12-01: daily check-in
-- 2026-12-02: daily check-in
+IyBEYWlseSBhY3Rpdml0eQoKLSAyMDI2LTExLTMwOiBkYWlseSBjaGVjay1pbgotIDIwMjYtMTItMDE6IGRhaWx5IGNoZWNrLWluCi0gMjAyNi0xMi0wMjogZGFpbHkgY2hlY2staW4KLSAyMDI2LTEyLTAzOiBkYWlseSBjaGVjay1pbgotIDIwMjYtMTItMDQ6IGRhaWx5IGNoZWNrLWluCi0gMjAyNi0xMi0wNTogZGFpbHkgY2hlY2staW4KLSAyMDI2LTEyLTA2OiBkYWlseSBjaGVjay1pbgo=
